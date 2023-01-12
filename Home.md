@@ -14,7 +14,7 @@ Ray Traced Reflections with DXR
 
 Skybox1
 
-![rtr_multibounce_fix](https://user-images.githubusercontent.com/11644393/211970988-bd52a53d-b918-495f-888c-df034b1b55ae.jpg)
+![rtr_multibounce_fix](https://user-images.githubusercontent.com/11644393/211977004-d3ec684f-cc0c-4958-b378-a961caedfd8c.jpg)
 
 Skybox2 (well actually multiple bounces in Skybox1 was buggy)
 
