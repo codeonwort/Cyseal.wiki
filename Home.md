@@ -16,5 +16,12 @@ Skybox1
 
 ![rtr_multibounce_fix](https://user-images.githubusercontent.com/11644393/211977004-d3ec684f-cc0c-4958-b378-a961caedfd8c.jpg)
 
-Skybox2 (well actually multiple bounces in Skybox1 was buggy)
+Skybox2
 
+![2023_04_25_diffuse_gi](https://user-images.githubusercontent.com/11644393/234315027-8311aee9-5662-43f2-a47e-02080d452031.jpg)
+
+Diffuse global illumination (all surfaces are forced to be Lambertian)
+
+![2023_04_25_microfacet_1](https://user-images.githubusercontent.com/11644393/234315105-bdb18772-7ab5-419e-9a52-4c7f07cfafe7.jpg)
+
+Global illumination with microfacet BRDF
