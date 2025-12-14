@@ -26,6 +26,10 @@ Diffuse global illumination (all surfaces are forced to be Lambertian)
 
 Global illumination with microfacet BRDF
 
+![pathtracing_denoised](https://github.com/user-attachments/assets/867901d4-5547-4020-9f93-7f233a99acbb)
+
+Path tracing + Intel Denoiser
+
 ![visbuffer_objectID](https://github.com/user-attachments/assets/ec98caa1-b251-4e69-a8c3-5aced73af387)
 ![visbuffer_baryUV](https://github.com/user-attachments/assets/f662ea09-4868-49ed-9d14-a91cc5e1c762)
 ![visbuffer_albedo](https://github.com/user-attachments/assets/e2f607ba-2459-4279-b769-658143fc43f0)
